@@ -1,0 +1,32 @@
+# ============================================================
+# Multi-Model CLI Chat — 配置文件模板
+# 复制此文件为 config.yaml 并填入你的 API Key
+# config.yaml 已在 .gitignore 中，不会被提交到 GitHub
+# ============================================================
+
+api_keys:
+  deepseek: "your-deepseek-api-key-here"
+  minimax: "your-minimax-api-key-here"
+  mimo: "your-mimo-api-key-here"
+
+# 模型名称映射（按官方 API 文档填写）
+models:
+  deepseek: "deepseek-chat"
+  minimax: "abab6.5s-chat"
+  mimo: "mimo-chat"
+
+# API 基础地址
+endpoints:
+  deepseek: "https://api.deepseek.com"
+  minimax: "https://api.minimaxi.com"
+  mimo: "https://api.mimo.xiaomi.com"
+
+# 默认设置
+defaults:
+  model: "deepseek"
+  max_tokens: 2048
+  temperature: 0.7
+
+# 对话历史保存目录
+session:
+  save_dir: "./sessions"
